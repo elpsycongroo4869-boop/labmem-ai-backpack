@@ -74,6 +74,23 @@ AI 可以按需取用背包里的排障知识，重新审视问题、寻找根�
 
 需要哪几件，就组合哪几件。干活途中发现新的问题，也可以随时再打开另一个口袋。
 
+#### 这些工具是谁做的？
+
+**背包上写着 LabMem，里面的工具却有许多不同的作者。**
+
+项目发起人 rexim 亲手写的提示词只有一条。背包里的大部分工具都来自网上，有的是工程师公开分享的提示词，有的是我们从技术文章、设计研究和开源项目里学到的方法。
+
+举几个例子。把这些作者分享的方法换成日常说法，你可以这样问 AI：
+
+- **Lauren Tan（poteto，土豆姐）** · 加新功能之前，先帮我看看，哪些代码已经用不上了？哪些地方重复做了同一件事？[pstack · 先做减法](https://github.com/cursor/plugins/blob/8b41f6814e682e6c9614ab8537724a0dc72bdc3a/pstack/skills/principle-subtract-before-you-add/SKILL.md)
+- **Jesse Vincent** · 这个问题怎么又出现了？先别急着改，帮我查查最早是从哪一步开始出错的。[Superpowers · 系统排障](https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/SKILL.md)
+- **Simon Willison** · 动手改之前，先把项目现有的测试跑一遍，看看哪些问题原来就有。[先跑测试](https://simonwillison.net/guides/agentic-engineering-patterns/first-run-the-tests/)
+- **Jakob Nielsen** · 用户点了“保存”以后，能看出来还在保存、已经存好了，还是保存失败了吗？[界面可用性原则](https://www.nngroup.com/articles/ten-usability-heuristics/)
+
+我们做的，是把这些散落在各处的好工具挑出来，整理成中文，分门别类地装进背包。这样，哪怕你从没听过这些作者的名字，也能在遇到问题时用上他们的经验。
+
+更多作者和作品见[团队与致谢](CREDITS.md)，每件工具的出处可以在[来源索引](SOURCES.md)里查到。
+
 ### 侧袋｜独立排障急救箱
 
 装着 13 条实用的排障原则。
